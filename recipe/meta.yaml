@@ -59,6 +59,8 @@ requirements:
     - r-rlang
     - r-runjags
     - r-scales
+    - r-ps
+    - r-statmod
   run:
     - jags
     - r-base
@@ -74,6 +76,8 @@ requirements:
     - r-rlang
     - r-runjags
     - r-scales
+    - r-ps
+    - r-statmod
 
 test:
   commands:
